@@ -1,0 +1,11 @@
+{
+  "workersApiBase": "https://card-manager-api.y4m1r1n.workers.dev",
+  "imageProxyBase": "https://ygoh-list.onrender.com",
+  "masterCsvUrl": "https://yami-rin.github.io/ygoh_list/yugioh_cards_master.csv",
+  "webReferer": "https://yami-rin.github.io/ygoh_list/card_list.html",
+  "deckMainMax": 60,
+  "deckExtraMax": 15,
+  "deckSideMax": 15,
+  "deckPerCardMax": 3,
+  "notice": { "enabled": false, "message": "" }
+}
